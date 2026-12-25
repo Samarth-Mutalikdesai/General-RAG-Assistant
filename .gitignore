@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Private documents
+documents/
+*.pdf
+
+# AI models
+models/
+*.safetensors
+*.pth
+*.bin
+
+# Vector database
+vector_database/
+*.npy
+*.index
+
+# Cache
+cache/
+.cache/
+
+# Private evaluation data
+evaluation/
+*.csv
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
