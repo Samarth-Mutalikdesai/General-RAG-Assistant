@@ -1,0 +1,13 @@
+{
+    "evaluation_questions": 12,
+    "answerable_questions": 9,
+    "unanswerable_questions": 3,
+    "document_hit_at_5_percent": 88.89,
+    "document_mrr": 0.8889,
+    "keyword_match_percent": 44.44,
+    "verification_success_percent": 44.44,
+    "abstention_success_percent": 66.67,
+    "average_response_time_seconds": 4.83,
+    "minimum_response_time_seconds": 1.44,
+    "maximum_response_time_seconds": 12.96
+}
